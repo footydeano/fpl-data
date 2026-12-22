@@ -1502,3 +1502,7 @@
 2026-12-21 19:41:30Z    raw snapshot -> /home/runner/work/fpl-data/fpl-data/data/raw/2026-12-21_1941Z
 2026-12-21 19:41:30Z    players=686 fixtures=380 price_changes=0 refGW=17 deadline=2026-12-26T11:00:00Z
 2026-12-21 19:41:30Z    done in 0.7s
+2026-12-22 03:04:59Z  === FPL pull 2026-12-22_0304Z ===
+2026-12-22 03:04:59Z    raw snapshot -> /home/runner/work/fpl-data/fpl-data/data/raw/2026-12-22_0304Z
+2026-12-22 03:04:59Z    players=686 fixtures=380 price_changes=5 refGW=17 deadline=2026-12-26T11:00:00Z
+2026-12-22 03:04:59Z    done in 0.4s
