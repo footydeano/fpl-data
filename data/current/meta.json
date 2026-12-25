@@ -1,9 +1,9 @@
 {
-  "pulled_utc": "2026-12-25_0841Z",
+  "pulled_utc": "2026-12-25_1706Z",
   "reference_gw": 17,
   "reference_gw_deadline_utc": "2026-12-26T11:00:00Z",
   "total_players": 686,
   "total_fixtures": 380,
-  "price_changes_since_last_pull": 3,
-  "total_managers": 11475022
+  "price_changes_since_last_pull": 0,
+  "total_managers": 11477039
 }
