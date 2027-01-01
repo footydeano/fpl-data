@@ -1,9 +1,9 @@
 {
-  "pulled_utc": "2027-01-01_1757Z",
-  "reference_gw": 19,
-  "reference_gw_deadline_utc": "2027-01-01T18:30:00Z",
+  "pulled_utc": "2027-01-01_2320Z",
+  "reference_gw": 20,
+  "reference_gw_deadline_utc": "2027-01-05T18:00:00Z",
   "total_players": 695,
   "total_fixtures": 380,
   "price_changes_since_last_pull": 0,
-  "total_managers": 11523488
+  "total_managers": 11525890
 }
